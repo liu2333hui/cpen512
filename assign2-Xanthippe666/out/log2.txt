@@ -1,0 +1,33 @@
+*************************THREAD 2 - BARRIER 0 - attempt at balance*************************
+cpu_numbs = 32
+(3) 12.102732, wait: 5.306325
+(4) 12.102720, wait: 2.807873
+(0) 12.102797, wait: 1.383613
+(6) 12.102617, wait: 7.261274
+(2) 12.102632, wait: 3.745873
+(5) 12.102717, wait: 4.141284
+(1) 12.102806, wait: 1.824112
+(7) 12.102611, wait: 10.358933
+12.104027
+*************************THREAD 2 - BARRIER 0 - no attempt at balance*************************
+cpu_numbs = 32
+(4) 7.245963, wait: 1.093149
+(7) 7.245729, wait: 1.853524
+(2) 7.246006, wait: 0.663342
+(3) 7.246004, wait: 1.459709
+(0) 7.246047, wait: 0.443764
+(6) 7.245885, wait: 1.245301
+(1) 7.246042, wait: 0.323068
+(5) 7.245957, wait: 0.961855
+7.247416
+*************************THREAD 3 - BARRIER 0 fastest.exe forwardMatrix (1).c forwardMatrix.c MPIforwardMatrix.c run.sh thread1 thread1.c thread1.sh thread2 thread2.c thread2.sh THREADbalance.sh ThreadForwardMatrix.c THREADForwardMatrix.c.copy THREADrun.sh THREADtest.sh
+cpu_numbs = 32
+(1) 9.734085, wait: 1.592167
+(5) 9.717373, wait: 1.528191
+(0) 9.737237, wait: 2.038542
+(3) 9.722064, wait: 1.330005
+(6) 9.731599, wait: 1.924695
+(4) 9.730018, wait: 2.067034
+(7) 9.722858, wait: 1.039294
+(2) 9.726161, wait: 2.668375
+9.737927
